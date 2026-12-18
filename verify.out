@@ -1,0 +1,13 @@
+order 16 dimension 17
+scaled by ten to the power 565 [-7.7638489482878244421379699923800889700944579553861 +/- 3.44e-50]
+reject 1 instance
+reject 2 instance
+reject 3 integer fields
+reject 4 degree or scale
+reject 5 interval excluding zero
+reject 6 interval excluding zero
+reject 7 determinant enclosure
+reject 8 determinant enclosure
+reject 9 determinant enclosure
+reject 10 schema
+translation control: determinant contains zero

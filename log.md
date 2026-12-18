@@ -1,0 +1,13 @@
+# Research record · 18 December 2026 UTC
+
+[Selected tool events](trace.jsonl) contain timestamps, summaries and redacted output excerpts. The record is selective, not a transcript. For exact text consult the cited papers; PDF excerpts can be interleaved or split. Reference numbers are in the [note](proof.md).
+
+- **19:43–19:49.** A cross-field search located the higher-degree question in [1]. Compared the variable playing the role of time and the Laplacian constraint with planar magnetic flow. Checked experimental context [8] and the torus result [4]. Used complex velocity coordinates to obtain a necessary condition on the scalar part of a first integral.
+- **19:49–19:56.** Formulated a separate two-mode question on a true invariant plane of a three-dimensional vacuum field. Derived single-mode rigidity by a local inverse-function test, and an exponential comparison. Kept local and global assumptions separate. Compared [2,3,5,6]. Reviewed OpenAlex citing records for [1]. Journal access for [7] was limited (403/429); used the publisher abstract on INSPIRE only. Its quadratic, six-dimensional result has a different scope.
+- **19:56–20:01.** Checked the hyperbolic counterexample and the signs of the two planar Laplacian eigenvalues. Derived the quadratic commutators, Euler-operator identity and angular restrictions in Sections 5–7. Extended the exponential comparison to polynomial factors. The two contours give examples that pass the leading test. The measure theorem does not cover the second contour.
+- **20:02–20:05.** Computed local obstructions at several orders through 16 using Arb. At degree 16 compared 1024-bit trials with the final 768-bit check. For independent reconstruction, a first recurrence implementation lacked a base moment; the index zero equation is tautological. Used quadrature for all four base moments, then series inversion and the determinant transformation. Matched the scaled value. Tested altered inputs and a positive integrability control.
+- **20:05–20:09.** Checked the algebra independently, including wrong signs, compared Physics Commons records and GitHub issues, and matched the seven pinned preprints bytewise with the retrieved PDFs. PC-1596 and PC-6256 involve billiard reflection in constant fields. Reviewed the scope of Theorem 3 in [4]. No exact match or resolution found; the search is not exhaustive.
+
+For review, without a priority claim. The bound of 16 concerns one explicit field. We neither infer an all-degree obstruction for that field from a finite computation nor assume the representation (14) for all local profiles.
+
+Xinglang Zhang and Zhiqing Cui. Equal contributions. [Tools and licensing](README.md).

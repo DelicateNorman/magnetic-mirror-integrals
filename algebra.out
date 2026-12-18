@@ -1,0 +1,5 @@
+mixed signs: Maxwell, Lorentz, independence; changed profile fails
+quadratic commutators: verified on an arbitrary germ
+angular and negative-ray kernel identity; reversed sign fails
+one-mode exceptional Laurent coefficients verified
+degree 1..12, monomial cases 80155 wrong relative sign detected 36890
